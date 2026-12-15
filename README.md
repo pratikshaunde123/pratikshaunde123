@@ -1,37 +1,206 @@
-<h1 align="center">Hi 👋, I'm Pratiksha Khendke</h1>
-<h3 align="center">A passionate Software developer from India</h3>
+ 
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pratikshakhendake123&label=Profile%20views&color=0e75b6&style=flat" alt="pratikshakhendake123" /> </p>
+# Hi there, I'm Pratiksha Khendake 👋
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pratikshakhendake123" alt="pratikshakhendake123" /></a> </p>
+### Java Developer | Full Stack Developer | Software Engineer
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+Building practical applications, solving problems, and continuously learning new technologies.
 
-- 🔭 I’m currently working on [Smart Society Connect](https://github.com/pratikshaunde123/Smart-Society-Connect/blob/main/Smart_Society_Connect_Phase1_Human_Language.pptx)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2ECC71&center=true&vCenter=true&width=600&lines=Java+%26+Spring+Boot+Developer;Full+Stack+Developer;React+%26+MySQL+Enthusiast;Always+Learning+Something+New" alt="Typing SVG" />
 
-- 🌱 I’m currently learning **CDAC-AC**
+[![GitHub followers](https://img.shields.io/github/followers/pratiksha123?style=for-the-badge&logo=github&color=181717)](https://github.com/pratiksha123)
+[![GitHub stars](https://img.shields.io/github/stars/pratiksha123?style=for-the-badge&logo=github&color=yellow)](https://github.com/pratiksha123?tab=repositories)
+![Profile Views](https://komarev.com/ghpvc/?username=pratiksha123&style=for-the-badge&color=2ecc71)
 
-- 👯 I’m looking to collaborate on [SQL](https://github.com/pratikshaunde123/SQL/blob/main/08_10_2026.txt)
+</div>
 
-- 🤝 I’m looking for help with [ASP.NET](https://github.com/pratikshaunde123/ASP.NET_Project_Maintain_information/blob/main/EFCORE.csproj)
+---
 
-- 💬 Ask me about **Full Stack**
+## 👩‍💻 About Me
 
-- 📫 How to reach me **pratikshakhendake@gmail.com**
+Hello! I'm **Pratiksha Khendake**, a Computer Engineering graduate and aspiring Software Developer.
 
-- ⚡ Fun fact **I am Software Devloper**
+- 🎓 BE in Computer Engineering – 2024.
+- 💻 Interested in Java Development and Full Stack Development.
+- 🌱 Currently strengthening my skills in Java, Spring Boot, React and MySQL.
+- 🚀 Working on real-world software development projects.
+- 🧠 Interested in problem-solving, software design and learning new technologies.
+- 🎯 Goal: To become a skilled Software Engineer and build impactful applications.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/pratiksha-khendake" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/pratiksha-khendake" height="30" width="40" /></a>
-<a href="https://instagram.com/0644pratiksha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="0644pratiksha" height="30" width="40" /></a>
+> "Built under pressure. Growing with purpose."
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,cpp,cs,js,python" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://bulma.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/gilbarbara/logos/804dc257b59e144eaca5bc6ffd16949752c6f789/logos/bulma.svg" alt="bulma" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://sculpin.io/" target="_blank" rel="noreferrer"> <img src="https://gist.githubusercontent.com/vivek32ta/c7f7bf583c1fb1c58d89301ea40f37fd/raw/1782aef8672484698c0dd407f900c4a329ed5bc4/sculpin.svg" alt="sculpin" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://lucene.apache.org/solr/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_solr/apache_solr-icon.svg" alt="solr" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://svelte.dev" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" alt="svelte" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://www.wxwidgets.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/WxWidgets.svg" alt="wx_widgets" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+### Frontend Development
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pratikshakhendake123&show_icons=true&locale=en&layout=compact" alt="pratikshakhendake123" /></p>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,vite,tailwind" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=pratikshakhendake123&show_icons=true&locale=en" alt="pratikshakhendake123" /></p>
+### Backend Development
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pratikshakhendake123&" alt="pratikshakhendake123" /></p>
+<p>
+<img src="https://skillicons.dev/icons?i=spring,dotnet,mysql" />
+</p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,eclipse,idea,selenium,docker" />
+</p>
+
+**Additional Knowledge:** JDBC, Hibernate, Spring Security, REST APIs, JWT, JPA, SQL, Maven, Postman, Azure Fundamentals.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Smart Society Connect
+
+**Integrated Resident Engagement Platform**
+
+A full-stack residential society management application designed to simplify communication and daily society operations.
+
+- Resident and admin management.
+- Visitor management.
+- Complaint management.
+- Billing and payment management.
+- Announcements and meeting management.
+
+**Technologies:** Java, Spring Boot, React.js, MySQL, Spring Security, JWT, Tailwind CSS.
+
+### 2. EV Charging Station Slot Booking System
+
+A web-based application designed to simplify electric vehicle charging station slot booking.
+
+- Charging station slot management.
+- Online slot booking.
+- Database-driven application.
+
+**Technologies:** HTML, CSS, JavaScript, SQL.
+
+### 3. Image Encryption and Decryption
+
+A security-focused project for encrypting and decrypting image data.
+
+- Image encryption and decryption.
+- AES encryption.
+- Object-oriented programming concepts.
+
+**Technologies:** Java, Python, OOP, AES, GitHub.
+
+### 4. Automation Testing Projects
+
+Practicing web application automation using Selenium and Java.
+
+- Browser automation.
+- XPath and WebElement handling.
+- Alerts and window handling.
+- Test automation fundamentals.
+
+**Technologies:** Java, Selenium WebDriver, TestNG.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<!-- GitHub analytics: contributions, streak, stars and language insights -->
+
+<a href="https://gitshine.com/stats/pratiksha123">
+<img src="https://gitshine.com/card/pratiksha123?theme=tokyonight" alt="Pratiksha's GitHub Analytics" width="95%" />
+</a>
+
+<br/><br/>
+
+<!-- Contribution streak -->
+
+<img src="https://streak-stats.demolab.com?user=pratiksha123&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Contribution Streak" width="95%" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/2ecc71/pratiksha123" alt="Pratiksha's GitHub Contribution Calendar" width="95%" />
+
+<br/>
+
+[View my complete GitHub contribution activity](https://github.com/pratiksha123)
+
+</div>
+
+---
+
+## 💻 Most Used Languages
+
+<div align="center">
+
+<img src="https://gitshine.com/card/pratiksha123?layout=languages&theme=tokyonight" alt="Most Used Programming Languages" width="90%" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Explore%20My%20Profile-181717?style=for-the-badge&logo=github)](https://github.com/pratiksha123)
+
+[![Repositories](https://img.shields.io/badge/View-All%20Repositories-2ecc71?style=for-the-badge&logo=github)](https://github.com/pratiksha123?tab=repositories)
+
+[![Contributions](https://img.shields.io/badge/View-Contributions-8957e5?style=for-the-badge&logo=github)](https://github.com/pratiksha123?tab=overview)
+
+</div>
+
+---
+
+## 🎯 Currently Learning
+
+- Advanced Java and Object-Oriented Programming.
+- Spring Boot and Spring Security.
+- REST API development.
+- React.js and modern frontend development.
+- Data Structures and Algorithms.
+- Software Testing and Selenium Automation.
+- Database design and MySQL.
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/pratiksha123">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<!-- Add your verified LinkedIn profile URL when available -->
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my GitHub profile!
+
+**Let's learn, build, and grow together.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ecc71,100:8957e5&height=100&section=footer" width="100%" />
+
+</div>
